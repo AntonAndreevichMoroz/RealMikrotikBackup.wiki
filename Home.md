@@ -1,11 +1,11 @@
 # Wiki продукта Real Mikrotik Backup.
 
-[Архитектура приложения](architecture)
+[Архитектура приложения](Architecture)
 
-[Установка](installation)
+[Установка](Installation)
 
-[Описание настроек](Найстройки системы)
+[Описание настроек](System_settings)
 
-[Кастоматизация](custom)
+[Кастоматизация](Customization)
 
-[FAQ](faq)
+[FAQ](FAQ)
