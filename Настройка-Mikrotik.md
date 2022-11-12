@@ -2,7 +2,7 @@
 
 Для безопасности можно создать отдельную группу с минимальными правами, необходимыми для резервного копирования
 
-`/user group add name=forbackup policy=ssh,ftp,read,write,policy,test,sensitive,!local,!telnet,!reboot,!winbox,!password,!web,!sniff,!api,!romon,!dude,!tikapp`
+`/user group add name=forbackup policy=ssh,ftp,read,write,policy,test,sensitive,!local,!telnet,!reboot,!winbox,!password,!web,!sniff,!api,!romon`
 
 И создать отдельного пользователя, включив его в эту группу
 
